@@ -1,7 +1,7 @@
 # Innovators Quest
 
 An WebGL-driven landing page for the Innovators Quest club, styled
-as an **electric-pink + white "neo-city"** neon experience. The signature element
+as an **electric-red + white "neo-city"** neon experience. The signature element
 is a real **3D microchip**: it floats, reacts to your cursor, and splits open on
 click to reveal a glowing core with rising energy motes.
 
