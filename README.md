@@ -1,4 +1,4 @@
-# Innovators Quest - DEVANSH POKHARIYA
+# Innovators Quest
 
 An WebGL-driven landing page for the Innovators Quest club, styled
 as an **electric-pink + white "neo-city"** neon experience. The signature element
